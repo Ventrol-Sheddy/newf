@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Daily Journal | Blog</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">The Daily Journal</a>
+      <div class="nav-actions">
+        <button id="open-write-modal" class="btn btn-primary">+ Write Post</button>
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero & Search Bar -->
+  <section class="hero">
+    <h1>Stories, Ideas & Insights</h1>
+    <p>Explore articles on technology, design, and everyday productivity.</p>
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search articles by title or keyword...">
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Category Filter Buttons -->
+    <div class="filter-bar" id="category-filters">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Tech">Tech</button>
+      <button class="filter-btn" data-category="Design">Design</button>
+      <button class="filter-btn" data-category="Lifestyle">Lifestyle</button>
+    </div>
+
+    <!-- Blog Post Grid -->
+    <div class="posts-grid" id="posts-grid">
+      <!-- Posts are injected here via JavaScript -->
+    </div>
+  </main>
+
+  <!-- Read Article Modal -->
+  <div id="read-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close-btn" id="close-read-modal">&times;</button>
+      <span class="badge" id="modal-category">Category</span>
+      <h2 id="modal-title">Article Title</h2>
+      <p class="meta" id="modal-meta">By Author • Date</p>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Write New Post Modal -->
+  <div id="write-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close-btn" id="close-write-modal">&times;</button>
+      <h2>Publish a New Article</h2>
+      <form id="new-post-form">
+        <input type="text" id="post-title" placeholder="Article Title" required>
+        <select id="post-category" required>
+          <option value="Tech">Tech</option>
+          <option value="Design">Design</option>
+          <option value="Lifestyle">Lifestyle</option>
+        </select>
+        <input type="text" id="post-author" placeholder="Your Name" required>
+        <textarea id="post-content" rows="6" placeholder="Write your article here..." required></textarea>
+        <button type="submit" class="btn btn-primary">Publish Post</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 The Daily Journal. Built with HTML, CSS & JS.</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
